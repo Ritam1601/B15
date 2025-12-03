@@ -193,7 +193,7 @@
   function scaleTypography(){
     const imgW = bgImg.clientWidth || 500;
     const scale = imgW / 500;
-    const fs = Math.max(8, Math.min(18, Math.round(4 * scale)));
+    const fs = Math.max(8, Math.min(12, Math.round(4 * scale)));
     poem.style.fontSize = fs + 'px';
     signature.style.fontSize = Math.max(10, Math.round(6 * scale)) + 'px';
   }
